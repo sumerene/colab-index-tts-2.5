@@ -1,12 +1,16 @@
-.DS_Store
+# Do not publish voice samples, outputs, keys, or model weights.
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-node_modules/
-frontend/dist/
-frontend/apps/*/dist/
-frontend/packages/*/dist/
-*.tsbuildinfo
-release_artifacts/
-.runtime_data/
+.ipynb_checkpoints/
+.env
+.env.*
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.webm
+*.safetensors
+*.pth
+*.pt
+*.ckpt
